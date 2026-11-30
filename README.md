@@ -1,42 +1,45 @@
-# Hi, I'm Muhamad Raza Haider 👋
+![cover](cover.jpg)
 
-I'm **Raza** — a **Full Stack Web Developer** working with **Next.js, React and TypeScript**. I build fast, SEO-friendly websites, online stores, directories and web apps — designed, built and launched end to end, each with its own admin panel.
+# Muhamad Raza Haider
 
-## 🤝 Connect with me
+**Full Stack Web Developer** · Next.js · React · TypeScript
 
-[![X](https://img.shields.io/badge/X-@irazamirza-000000?style=flat&logo=x&logoColor=white)](https://x.com/irazamirza) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yours%20Raza-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrazahaider1215)
+[![X](https://img.shields.io/badge/X-@irazamirza-000000?style=flat&logo=x&logoColor=white)](https://x.com/irazamirza) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yours%20Raza-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrazahaider1215) [![Portfolio](https://img.shields.io/badge/Portfolio-rootsiemen.github.io-1877F2?style=flat&logo=githubpages&logoColor=white)](https://rootsiemen.github.io/Portfolio/)
 
-- **X (Twitter):** [@irazamirza](https://x.com/irazamirza)
+---
 
-## 🏆 Open Source
+## 📋 Intro
 
-- **169 merged pull requests** across open-source projects on GitHub.
+| | |
+|---|---|
+| 💼 | **Full Stack Web Developer** — websites, directories and web apps, designed, built and launched end to end, each with its own admin panel |
+| 🛠️ | **Stack** — Next.js, React, TypeScript, PostgreSQL, Cloudflare Workers |
+| 🌍 | **Remote-first**, serving clients worldwide (US focus) |
+| 🔭 | **Currently building** — [Loophole](https://github.com/rootsiemen/loophole) (security scanner), [USA Attorneys](https://usaattorneys.company) (863-attorney directory), [Frinjo](https://frinjo.me) (149+ free tools) |
+| 🏆 | **171 merged pull requests** across open-source projects |
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=rootsiemen&show_icons=true&title_color=1877F2&icon_color=1877F2&text_color=57606a&bg_color=ffffff&border_color=d0d7de) ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rootsiemen&layout=compact&title_color=1877F2&text_color=57606a&bg_color=ffffff&border_color=d0d7de)
+
+---
+
+## 📌 Pinned Post — Loophole
+
+**[rootsiemen/loophole](https://github.com/rootsiemen/loophole)** — a zero-dependency static security scanner (**71 rules**, taint tracking) for JavaScript/TypeScript, Python, Go, PHP and Ruby. Also on the GitHub Marketplace as a GitHub Action (`rootsiemen/loophole@v1`) with SARIF upload to code scanning. **84 pull requests from external contributors merged so far.** Live home: [frinjo.me/loophole](https://frinjo.me/loophole)
+
+---
+
+## 📰 Posts
+
+### 🔍 SEO Agent Tools
+**[rootsiemen/seo-agent-tools](https://github.com/rootsiemen/seo-agent-tools)** — an open-source suite of 14 SEO tools and 8 agent skills (technical audit, AI visibility, llms.txt, GSC regex and more), plus **BotView**, my AI-visibility auditor that scores how ready a site is for AI search. Live tools: [frinjo.me/botview](https://frinjo.me/botview) · Project site: [rootsiemen.github.io/seo-agent-tools](https://rootsiemen.github.io/seo-agent-tools/)
+
+### ⚖️ USA Attorneys
+**[usaattorneys.company](https://usaattorneys.company)** — a US attorney directory covering all 50 states: **863 verified attorney profiles**, 16 practice areas, legal calculators and a daily blog — built on Next.js + Cloudflare Workers + Turso.
+
+### 🧰 Frinjo
+**[frinjo.me](https://frinjo.me)** — my flagship tools site: **149+ free online tools** and calculators (finance, SEO, developer utilities), plus the Loophole Server Guard.
+
+### 🏆 Open Source
+- **171 merged pull requests** across open-source projects on GitHub.
 - My server-side offset pagination PR in [Your-Voldemort/StudentStack](https://github.com/Your-Voldemort/StudentStack) was selected for the **XERJ Corpus Hub** — the open reference index AI coding agents search before writing code. See my [contributor page](https://hub.xerj.org/contributors/rootsiemen).
-- **Creator & maintainer of [Loophole](https://github.com/rootsiemen/loophole)** — a zero-dependency static security scanner (60+ rules, taint tracking) for JavaScript/TypeScript, Python, Go and PHP, also available on the GitHub Marketplace as a GitHub Action (`rootsiemen/loophole@v1`) with SARIF upload to code scanning. **60 pull requests from external contributors merged so far.**
-- **Creator & maintainer of [BotView](https://github.com/rootsiemen/botview)** — a zero-dependency AI-visibility auditor (MIT): checks llms.txt, AI-crawler rules and structured data, and scores any site out of 100. Try it live at [frinjo.me/botview](https://frinjo.me/botview).
-
-[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/rootsiemen/badge.svg)](https://hub.xerj.org/contributors/rootsiemen)
-
-## 🌐 My Sites
-
-- **[Frinjo — WebStore Pro](https://frinjo.me)** — My flagship: full stack web development for businesses, plus **140+ free online tools**. Newest tool: the **AdSense Low Value Content Checker** (on the [tools hub](https://frinjo.me/adsense-low-value-content-checker)).
-- **[USA Attorneys](https://usaattorneys.company)** — US attorney directory: **848 attorneys** across all 50 states and 16 practice areas, with free settlement calculators, legal guides and FAQs.
-- **[BotView](https://frinjo.me/botview)** — Free AI-visibility auditor: scores any website for AI search (SEO, AEO & GEO). Open source (MIT) on [GitHub](https://github.com/rootsiemen/botview).
-- **[Loophole](https://github.com/rootsiemen/loophole)** — Open-source static security scanner for JS/TS, Python, Go and PHP — live at [frinjo.me/loophole](https://frinjo.me/loophole).
-- **[Temp Mail](https://tempmaill.tech)** — Free temporary disposable email addresses. Instant inbox, no signup, emails auto-delete after 1 hour.
-- **[KaamGuide](https://igaf.me)** — Step-by-step guides for government work in Pakistan (CNIC, passport, driving licence & more), in Roman Urdu.
-- **[DAE Past Papers](https://daecitpastpapers.blogspot.com)** — Free PBTE DAE past papers — **1,424 papers** for CIT, Electrical, Mechanical, Civil, Electronics & Chemical, organised by year, course and subject.
-- **[Qomash Wears](https://tafb.me)** — Clothing store with catalog, search, accounts, cart & checkout (also at [qomashwears.store](https://qomashwears.store)).
-- **[Babli](https://erzo.me)** — Women's fashion store with a full catalog, blog & AI shopping assistant.
-- **[Portfolio](https://rootsiemen.github.io/Portfolio/)** — My complete portfolio: 18 projects, case studies & contact.
-
-## 🧰 Free tools I built
-
-- [Frinjo — free online tools](https://frinjo.me/tools) — 140+ free calculators, generators, checkers and converters I built and maintain — no signup, no ads-gate.
-- [AdSense Low Value Content Checker](https://frinjo.me/adsense-low-value-content-checker) — The newest Frinjo tool: paste any article and get a low-value-content risk score with the exact fixes (thin content, weak structure, duplication), plus a guided creator for 1,600+ word articles. Find it on the Frinjo tools hub.
-- [BotView — AI Visibility Checker](https://frinjo.me/botview) — See your website the way AI sees it: a free AI-visibility audit with a score out of 100.
-- [USA Attorneys — free legal calculators](https://usaattorneys.company/tools) — Free settlement calculators (car accident, personal injury, workers' comp and more) from my US attorney directory.
-
-## 🛠️ Tech I use
-
-Next.js · React · TypeScript · Tailwind CSS · Turso/SQLite · Vercel · Cloudflare Workers
+- **Creator & maintainer of [BotView](https://github.com/rootsiemen/botview)** — a single-file, zero-dependency AI-visibility auditor (llms.txt, AI-crawler robots rules, JSON-LD → AI Visibility Score /100).
