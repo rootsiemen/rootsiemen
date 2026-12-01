@@ -15,16 +15,16 @@
 | 💼 | **Full Stack Web Developer** — websites, directories and web apps, designed, built and launched end to end, each with its own admin panel |
 | 🛠️ | **Stack** — Next.js, React, TypeScript, PostgreSQL, Cloudflare Workers |
 | 🌍 | **Remote-first**, serving clients worldwide (US focus) |
-| 🔭 | **Currently building** — [Loophole](https://github.com/rootsiemen/loophole) (security scanner), [USA Attorneys](https://usaattorneys.company) (863-attorney directory), [Frinjo](https://frinjo.me) (149+ free tools) |
+| 🔭 | **Currently building** — [Loophalt](https://github.com/rootsiemen/loophalt) (security scanner), [USA Attorneys](https://usaattorneys.company) (863-attorney directory), [Frinjo](https://frinjo.me) (149+ free tools) |
 | 🏆 | **171 merged pull requests** across open-source projects |
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=rootsiemen&show_icons=true&title_color=1877F2&icon_color=1877F2&text_color=57606a&bg_color=ffffff&border_color=d0d7de) ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rootsiemen&layout=compact&title_color=1877F2&text_color=57606a&bg_color=ffffff&border_color=d0d7de)
 
 ---
 
-## 📌 Pinned Post — Loophole
+## 📌 Pinned Post — Loophalt
 
-**[rootsiemen/loophole](https://github.com/rootsiemen/loophole)** — a zero-dependency static security scanner (**71 rules**, taint tracking) for JavaScript/TypeScript, Python, Go, PHP and Ruby. Also on the GitHub Marketplace as a GitHub Action (`rootsiemen/loophole@v1`) with SARIF upload to code scanning. **84 pull requests from external contributors merged so far.** Live home: [frinjo.me/loophole](https://frinjo.me/loophole)
+**[rootsiemen/loophalt](https://github.com/rootsiemen/loophalt)** — a zero-dependency static security scanner (**99 rules**, taint tracking) for JavaScript/TypeScript, Python, Go, PHP and Ruby. Also on the GitHub Marketplace as a GitHub Action (`rootsiemen/loophalt@v1`) with SARIF upload to code scanning. **84 pull requests from external contributors merged so far.** Live home: [frinjo.me/loophalt](https://frinjo.me/loophalt)
 
 ---
 
@@ -37,7 +37,7 @@
 **[usaattorneys.company](https://usaattorneys.company)** — a US attorney directory covering all 50 states: **863 verified attorney profiles**, 16 practice areas, legal calculators and a daily blog — built on Next.js + Cloudflare Workers + Turso.
 
 ### 🧰 Frinjo
-**[frinjo.me](https://frinjo.me)** — my flagship tools site: **149+ free online tools** and calculators (finance, SEO, developer utilities), plus the Loophole Server Guard.
+**[frinjo.me](https://frinjo.me)** — my flagship tools site: **149+ free online tools** and calculators (finance, SEO, developer utilities), plus the Loophalt Server Guard.
 
 ### 🏆 Open Source
 - **171 merged pull requests** across open-source projects on GitHub.
